@@ -16,7 +16,7 @@ public class AuthServiceImpl {
     }
 
     @Override
-    public boolean emailExists() {
-
+    public boolean emailExists(String email) {
+        return userRepository.existsByEmail(email);
     }
 }
